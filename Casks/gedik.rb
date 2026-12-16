@@ -17,6 +17,15 @@ cask "gedik" do
   app "Gedik.app"
   binary "#{appdir}/Gedik.app/Contents/MacOS/gedik"
 
+  # Gedik is ad-hoc signed, not notarized: macOS kills a quarantined copy
+  # without a word (the gedik command exits 137). Clear the quarantine flag
+  # of this download in the staged copy, before it is moved into place.
+  preflight_steps do
+    run "/usr/bin/xattr",
+        args:  ["-dr", "com.apple.quarantine", "Gedik.app"],
+        chdir: "."
+  end
+
   zap trash: [
     "~/Library/Application Support/io.github.zencefilefendi.gedik",
     "~/Library/Caches/io.github.zencefilefendi.gedik",
@@ -24,7 +33,8 @@ cask "gedik" do
   ]
 
   caveats <<~EOS
-    Gedik is not notarized yet. If macOS refuses to open it, run:
-      xattr -dr com.apple.quarantine "#{appdir}/Gedik.app"
+    Gedik is not notarized by Apple yet; this cask clears the quarantine flag
+    on install so it opens normally. Source and builds:
+      https://github.com/zencefilefendi/gedik
   EOS
 end
