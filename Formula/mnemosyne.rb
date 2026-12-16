@@ -2,28 +2,28 @@
 class Mnemosyne < Formula
   desc "Project-local, forensic-grade telemetry for coding agents"
   homepage "https://github.com/zencefilefendi/mnemosyne"
-  version "0.5.2"
+  version "0.5.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/zencefilefendi/mnemosyne/releases/download/v0.5.2/mnemosyne_0.5.2_darwin_arm64.tar.gz"
-      sha256 "f85a03ce90fc96736c824f2408e0d3e93e04e33b871af363625f2e3d7da54bae"
+      url "https://github.com/zencefilefendi/mnemosyne/releases/download/v0.5.3/mnemosyne_0.5.3_darwin_arm64.tar.gz"
+      sha256 "94c4c30497852380b54bd802b7cc94df5c6dd837dd5e72c0f4f76f6d39ffb999"
     end
     on_intel do
-      url "https://github.com/zencefilefendi/mnemosyne/releases/download/v0.5.2/mnemosyne_0.5.2_darwin_amd64.tar.gz"
-      sha256 "4981b8c9f6e272a67501c86f6843e39e9a964551768e5605c7748aa4a7c95028"
+      url "https://github.com/zencefilefendi/mnemosyne/releases/download/v0.5.3/mnemosyne_0.5.3_darwin_amd64.tar.gz"
+      sha256 "642754ca3a1af1e394fe409943b4c7a9397c9b199259ef4d7430d6b5c92c5507"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/zencefilefendi/mnemosyne/releases/download/v0.5.2/mnemosyne_0.5.2_linux_arm64.tar.gz"
-      sha256 "b56848e4a870a34b08040976547b2a4fa02bb0a7eda26aa201e76e141097017a"
+      url "https://github.com/zencefilefendi/mnemosyne/releases/download/v0.5.3/mnemosyne_0.5.3_linux_arm64.tar.gz"
+      sha256 "74c34f26dc8f51dbb79322f2951435014232096ea0b84e6f2454f7e3071d470d"
     end
     on_intel do
-      url "https://github.com/zencefilefendi/mnemosyne/releases/download/v0.5.2/mnemosyne_0.5.2_linux_amd64.tar.gz"
-      sha256 "0052a9e886d77dea37af00c85e04cc74df0c954eb00c3f425678a1b659636b90"
+      url "https://github.com/zencefilefendi/mnemosyne/releases/download/v0.5.3/mnemosyne_0.5.3_linux_amd64.tar.gz"
+      sha256 "e7cc7ffb28e8758eac4d5480faa50fa658bb2e55e540e01553ca01c56a3eee52"
     end
   end
 
