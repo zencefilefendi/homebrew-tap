@@ -1,6 +1,6 @@
 cask "gedik" do
-  version "0.11.0"
-  sha256 "843fdc6763f441f00fd283a3df87398cdd87de2f17f5f444ef4a3132cb58d1a5"
+  version "0.12.0"
+  sha256 "ba9a6d61c095ababca89ff04f88a75919390f71eaacf9a7ee55ba9e4818ce79e"
 
   url "https://github.com/zencefilefendi/gedik/releases/download/v#{version}/Gedik_#{version}_universal.dmg"
   name "Gedik"
